@@ -1,0 +1,348 @@
+{
+  "exportado_el": "2026-12-19T13:35:16Z",
+  "series": {
+    "trm": [
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-19",
+        "valor": 3445.69
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-18",
+        "valor": 3459.43
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-17",
+        "valor": 3476.11
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-16",
+        "valor": 3505.18
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-15",
+        "valor": 3502.5
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-12",
+        "valor": 3507.07
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-11",
+        "valor": 3530.93
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-10",
+        "valor": 3486.37
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-08",
+        "valor": 3490.52
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-05",
+        "valor": 3523.12
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-04",
+        "valor": 3517.43
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-03",
+        "valor": 3468.37
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-02",
+        "valor": 3490.6
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-12-01",
+        "valor": 3495.77
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-28",
+        "valor": 3498.46
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-26",
+        "valor": 3630.89
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-25",
+        "valor": 3592.03
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-24",
+        "valor": 3505.92
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-21",
+        "valor": 3461.92
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-20",
+        "valor": 3415.1
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-19",
+        "valor": 3326.96
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-18",
+        "valor": 3309.55
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-14",
+        "valor": 3316.7
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-13",
+        "valor": 3301.91
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-11",
+        "valor": 3297.07
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-10",
+        "valor": 3269.88
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-07",
+        "valor": 3237.83
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-06",
+        "valor": 3228.26
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-05",
+        "valor": 3221.19
+      },
+      {
+        "serie_id": "trm",
+        "fecha": "2026-11-04",
+        "valor": 3235.59
+      }
+    ]
+  },
+  "macro": [
+    {
+      "id": "macro_sin-empresa-ca6e52_2026-w48_232952",
+      "cluster_id": 942852906,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-11-25T00:00:00Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?$limit=30&$order=vigenciadesde%20DESC#punto-2026-11-25",
+          "titulo": "Señal Macro: Dólar / TRM sube +2.46% situándose en 3592.03 COP (fecha 2026-11-25)",
+          "medio": "Datos Abiertos (trm)",
+          "fecha": "2026-11-25T00:00:00Z",
+          "certeza": "Confirmada"
+        }
+      ]
+    },
+    {
+      "id": "macro_sin-empresa-6f016a_2026-w47_75be94",
+      "cluster_id": 557522673,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-11-20T00:00:00Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?$limit=30&$order=vigenciadesde%20DESC#punto-2026-11-20",
+          "titulo": "Señal Macro: Dólar / TRM sube +2.65% situándose en 3415.1 COP (fecha 2026-11-20)",
+          "medio": "Datos Abiertos (trm)",
+          "fecha": "2026-11-20T00:00:00Z",
+          "certeza": "Confirmada"
+        }
+      ]
+    },
+    {
+      "id": "macro_sin-empresa-baec26_2026-w45_409e8e",
+      "cluster_id": 963870682,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-11-04T00:00:00Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?$limit=30&$order=vigenciadesde%20DESC#punto-2026-11-04",
+          "titulo": "Señal Macro: Dólar / TRM sube +1.65% situándose en 3235.59 COP (fecha 2026-11-04)",
+          "medio": "Datos Abiertos (trm)",
+          "fecha": "2026-11-04T00:00:00Z",
+          "certeza": "Confirmada"
+        }
+      ]
+    },
+    {
+      "id": "macro_sin-empresa-4f77d2_2026-w41_f46976",
+      "cluster_id": 928168884,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-10-06T00:00:00Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?$limit=30&$order=vigenciadesde%20DESC#punto-2026-10-06",
+          "titulo": "Señal Macro: Dólar / TRM cae -1.95% situándose en 3209.78 COP (fecha 2026-10-06)",
+          "medio": "Datos Abiertos (trm)",
+          "fecha": "2026-10-06T00:00:00Z",
+          "certeza": "Confirmada"
+        }
+      ]
+    },
+    {
+      "id": "macro_sin-empresa-a2aa9e_2026-w48_385a24",
+      "cluster_id": 45019018,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-11-28T00:00:00Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?$limit=30&$order=vigenciadesde%20DESC#punto-2026-11-28",
+          "titulo": "Señal Macro: Dólar / TRM cae -3.65% situándose en 3498.46 COP (fecha 2026-11-28)",
+          "medio": "Datos Abiertos (trm)",
+          "fecha": "2026-11-28T00:00:00Z",
+          "certeza": "Confirmada"
+        }
+      ]
+    },
+    {
+      "id": "macro_sin-empresa-a72ed9_2026-w51_e1a463",
+      "cluster_id": 886777452,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-12-18T22:23:38Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.portafolio.co/economia/banco-de-la-republica-sube-las-tasas-a-12-50-que-significa-para-quienes-tienen-cdt-508626",
+          "titulo": "Banco de la República sube las tasas de interés a 12,50%: ¿qué significa para quienes tienen CDT?",
+          "medio": "Portafolio",
+          "fecha": "2026-12-18T22:23:38Z",
+          "certeza": "Probable"
+        }
+      ]
+    },
+    {
+      "id": "macro_sin-empresa-ad5d8c_2026-w43_0fa79f",
+      "cluster_id": 305776630,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-10-22T11:25:00Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.valoraanalitik.com/premercado-mercados-retroceden-por-dudas-sobre-la-rentabilidad-de-inversiones-en-ia-brent-supera-los-us110/",
+          "titulo": "Premercado | Mercados retroceden por dudas sobre la rentabilidad de inversiones en IA: Brent supera los US$110",
+          "medio": "Valora Analitik",
+          "fecha": "2026-10-22T11:25:00Z",
+          "certeza": "Probable"
+        }
+      ]
+    },
+    {
+      "id": "macro_sin-empresa-497f85_2026-w40_db94fe",
+      "cluster_id": 52606007,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-10-02T15:28:26Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.valoraanalitik.com/tasas-de-interes-llegan-a-1225-quienes-salen-ganando-y-quienes-pierden-con-la-decision-del-banco-de-la-republica/",
+          "titulo": "Tasas de interés llegan a 12,25 %: ¿Quiénes salen ganando y quiénes pierden con la decisión del Banco de la República?",
+          "medio": "Valora Analitik",
+          "fecha": "2026-10-02T15:28:26Z",
+          "certeza": "Probable"
+        }
+      ]
+    },
+    {
+      "id": "macro_sin-empresa-5fdfef_2026-w50_fa3505",
+      "cluster_id": 247334345,
+      "etiqueta": "Movimiento Macroeconómico Significativo",
+      "tipo": "Macro",
+      "ultima": "2026-12-11T18:40:00Z",
+      "n_fuentes": 1,
+      "n_notas": 1,
+      "impacto": null,
+      "sectoresAfectados": [],
+      "resumen": null,
+      "articulos": [
+        {
+          "url": "https://www.valoraanalitik.com/dolar-en-colombia-cae-al-finalizar-la-semana-y-rompe-el-piso-de-los-3-500-petroleo-llega-a-minimos-de-agosto/",
+          "titulo": "Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega a mínimos de agosto",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-11T18:40:00Z",
+          "certeza": "Probable"
+        }
+      ]
+    }
+  ]
+}

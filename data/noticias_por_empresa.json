@@ -1,0 +1,1207 @@
+{
+  "exportado_el": "2026-12-19T13:35:16Z",
+  "estadisticas": {
+    "articulos_analizados": 2000,
+    "con_empresa": 138,
+    "sin_empresa": 1862
+  },
+  "empresas": [
+    {
+      "nombre": "Ecopetrol S.A.",
+      "ticker": "ECOPETROL",
+      "ticker_preferencial": null,
+      "sector": "Petróleo y Gas",
+      "n_noticias": 24,
+      "ultima": "2026-12-17T12:29:19Z",
+      "noticias": [
+        {
+          "titulo": "Ecopetrol invertirá hasta $ 25 billones en 2027: primer pozo con fracking en Colombia y meta de 730.000 barriles diarios",
+          "url": "https://www.eltiempo.com/economia/empresas/ecopetrol-invertira-hasta-25-billones-en-2027-primer-pozo-con-fracking-en-colombia-y-meta-de-730-000-barriles-diarios-3609977",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-17T12:29:19Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ecopetrol traza su hoja de ruta para 2027: invertirá hasta $25 billones y retomará fuerza en exploración",
+          "url": "https://www.valoraanalitik.com/ecopetrol-traza-su-hoja-de-ruta-para-2027-invertira-hasta-25-billones-y-retomara-fuerza-en-exploracion/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-17T11:53:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ecopetrol elimina cuatro vicepresidencias y reordena su cúpula desde enero para reducir costos y agilizar decisiones",
+          "url": "https://www.eltiempo.com/economia/empresas/ecopetrol-elimina-cuatro-vicepresidencias-y-reordena-su-cupula-desde-enero-para-reducir-costos-y-agilizar-decisiones-3609921",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-17T00:48:01Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ecopetrol lanza su plan 2027-2030: retoma el fracking, apunta a un millón de barriles diarios y buscará negocios en Argentina",
+          "url": "https://www.eltiempo.com/economia/sectores/ecopetrol-lanza-su-plan-2027-2030-retoma-el-fracking-apunta-a-un-millon-de-barriles-diarios-y-entrara-a-argentina-3609901",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-16T23:58:02Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ecopetrol reduce sus vicepresidencias y reorganiza su estructura organizacional para reducir duplicidades",
+          "url": "https://www.valoraanalitik.com/ecopetrol-reduce-sus-vicepresidencias-2026/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T23:40:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ahora | Ecopetrol revela plan 2027-2030 con foco en gas, fracking y producción con mayor crecimiento financiero",
+          "url": "https://www.valoraanalitik.com/ahora-ecopetrol-revela-plan-2027-2030-con-foco-en-gas-fracking-y-produccion-con-mayor-crecimiento-financiero/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T23:12:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ecopetrol podría enfrentar movilizaciones en zonas petroleras por despidos y entrega de campos maduros: la advertencia de la USO",
+          "url": "https://www.eltiempo.com/economia/ecopetrol-podria-enfrentar-movilizaciones-en-zonas-petroleras-por-despidos-y-entrega-de-campos-maduros-la-advertencia-de-la-uso-3609759",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-16T15:45:56Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ecopetrol recibirá en efectivo $1,56 billones que le adeuda el Gobierno por subsidios a combustibles",
+          "url": "https://www.valoraanalitik.com/ecopetrol-recibira-en-efectivo-156-billones-que-le-adeuda-el-gobierno-por-subsidios-a-combustibles/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T11:30:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "María Catalina Escobar, ex Ecopetrol, es la nueva vicepresidenta financiera de Promigas",
+          "url": "https://www.valoraanalitik.com/maria-catalina-escobar-ex-ecopetrol-es-la-nueva-vicepresidenta-financiera-de-promigas/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T23:20:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ecopetrol firma acuerdo para evaluar importación de gas desde Venezuela y producción en diez campos petroleros",
+          "url": "https://www.eltiempo.com/economia/sectores/ecopetrol-firma-acuerdo-para-evaluar-importacion-de-gas-desde-venezuela-y-produccion-en-diez-campos-petroleros-3608766",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-13T12:13:12Z",
+          "principal": true
+        },
+        {
+          "titulo": "Revisión de fórmula en el precio del diésel podría desembocar en pagarle menos por el combustible a Ecopetrol",
+          "url": "https://www.eltiempo.com/economia/sectores/revision-de-formula-en-el-precio-del-diesel-podria-desembocar-en-pagarle-menos-por-el-combustible-a-ecopetrol-3608137",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-13T12:05:56Z",
+          "principal": true
+        },
+        {
+          "titulo": "Relevante | Ecopetrol y PDVSA firman memorando para evaluar importación de gas y producción de hidrocarburos en Venezuela",
+          "url": "https://www.valoraanalitik.com/ecopetrol-pdvsa-memorando-gas-petroleo/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-11T20:46:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Caso Ricardo Roa: Ecopetrol y Hocol solicitan ser reconocidas como víctimas por presunto tráfico de influencias",
+          "url": "https://www.eltiempo.com/economia/empresas/caso-ricardo-roa-ecopetrol-y-hocol-solicitan-ser-reconocidas-como-victimas-por-presunto-trafico-de-influencias-3608466",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-10T21:27:41Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ecopetrol toma medidas por El Niño: aumentará oferta de diésel para generar energía",
+          "url": "https://www.valoraanalitik.com/ecopetrol-toma-medidas-por-el-nino-aumentara-oferta-de-diesel-para-generar-energia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-10T13:00:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Entrevista | Parex reinvierte dos tercios de sus utilidades en Colombia; prepara millonarias alianzas con Ecopetrol",
+          "url": "https://www.valoraanalitik.com/parex-utilidad-colombia-alianzas-ecopetrol/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-09T20:20:00Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Canacol Energy Ltd.",
+      "ticker": "CNE",
+      "ticker_preferencial": null,
+      "sector": "Gas Natural y Energía",
+      "n_noticias": 19,
+      "ultima": "2026-12-19T05:01:57Z",
+      "noticias": [
+        {
+          "titulo": "Canacol gana 10 días para renegociar 19 contratos de suministro y transporte de gas",
+          "url": "https://www.larepublica.co/empresas/canacol-gana-10-dias-para-renegociar-19-contratos-de-suministro-y-transporte-de-gas-4550199",
+          "medio": "La República",
+          "fecha": "2026-12-19T05:01:57Z",
+          "principal": true
+        },
+        {
+          "titulo": "Canacol logra acuerdos con nueve compañías y sigue negociando contrato para Cerro Matoso: estos son los detalles",
+          "url": "https://www.valoraanalitik.com/canacol-logra-acuerdos-sigue-negociando/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-18T21:01:38Z",
+          "principal": true
+        },
+        {
+          "titulo": "Cerro Matoso vs. Canacol Energy: lo que se juegan las empresas en decisivo fallo de la Supersociedades por contratos de gas",
+          "url": "https://www.eltiempo.com/economia/sectores/cerro-matoso-vs-canacol-energy-lo-que-se-juega-este-viernes-en-decisivo-fallo-de-la-supersociedades-por-contratos-de-gas-3610172",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-18T17:33:45Z",
+          "principal": true
+        },
+        {
+          "titulo": "Supersociedades aplaza audiencia y Canacol gana 10 días para renegociar contratos",
+          "url": "https://www.larepublica.co/empresas/supersociedades-aplaza-audiencia-y-canacol-gana-10-dias-para-renegociar-contratos-4549837",
+          "medio": "La República",
+          "fecha": "2026-12-18T15:14:34Z",
+          "principal": true
+        },
+        {
+          "titulo": "Aplazan para el 28 de diciembre el fallo sobre contratos de gas de Canacol Energy en Colombia: ¿qué hay detrás de la decisión?",
+          "url": "https://www.eltiempo.com/economia/sectores/supersociedades-aplaza-para-el-28-de-diciembre-su-fallo-sobre-contratos-de-gas-de-canacol-energy-por-que-tomo-esa-decision-3610306",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-18T15:04:28Z",
+          "principal": true
+        },
+        {
+          "titulo": "Canacol Energy vs. Cerro Matoso: lo que se juega este viernes en decisivo fallo de la Supersociedades por los contratos de gas",
+          "url": "https://www.eltiempo.com/economia/sectores/canacol-energy-vs-cerro-matoso-lo-que-se-juega-este-viernes-en-decisivo-fallo-de-la-supersociedades-por-los-contratos-de-gas-3610172",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-17T20:28:13Z",
+          "principal": true
+        },
+        {
+          "titulo": "Tras más de un año, arranca la cuenta regresiva para definir el futuro de Canacol",
+          "url": "https://www.larepublica.co/empresas/tras-mas-de-un-ano-arranca-la-cuenta-regresiva-para-definir-el-futuro-de-canacol-4545383",
+          "medio": "La República",
+          "fecha": "2026-12-14T05:01:06Z",
+          "principal": true
+        },
+        {
+          "titulo": "Superservicios intensifica vigilancia sobre Canacol Energy por recortes en el suministro de gas a la industria",
+          "url": "https://www.eltiempo.com/economia/sectores/superservicios-intensifica-vigilancia-sobre-canacol-energy-por-recortes-en-el-suministro-de-gas-a-la-industria-3608173",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-09T20:24:46Z",
+          "principal": true
+        },
+        {
+          "titulo": "SuperServicios intensifica vigilancia sobre suministro de gas de Canacol y alerta por caída en entregas",
+          "url": "https://www.valoraanalitik.com/superservicios-intensifica-vigilancia-sobre-suministro-de-gas-de-canacol-y-alerta-por-caida-en-entregas/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-09T15:20:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Superservicios intensificó la vigilancia sobre el suministro de gas natural de Canacol",
+          "url": "https://www.larepublica.co/empresas/superservicios-intensifica-vigilancia-sobre-el-suministro-de-gas-de-canacol-y-el-cumplimiento-de-la-asignacion-a-prorrata-4543209",
+          "medio": "La República",
+          "fecha": "2026-12-09T14:07:24Z",
+          "principal": true
+        },
+        {
+          "titulo": "Cerro Matoso advierte que podría detener toda su operación en Córdoba por un nuevo recorte de gas de Canacol",
+          "url": "https://www.eltiempo.com/economia/cerro-matoso-advierte-que-podria-detener-toda-su-operacion-en-cordoba-por-un-nuevo-recorte-de-gas-de-canacol-3606906",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-06T13:53:09Z",
+          "principal": true
+        },
+        {
+          "titulo": "Cerro Matoso advierte sobre nuevo incumplimiento de entregas de gas de Canacol",
+          "url": "https://www.larepublica.co/empresas/cerro-matoso-advierte-sobre-nuevo-incumplimiento-de-entregas-de-gas-de-canacol-4540631",
+          "medio": "La República",
+          "fecha": "2026-12-04T13:03:42Z",
+          "principal": true
+        },
+        {
+          "titulo": "Canacol necesitaría inversión de hasta US$100 millones para duplicar su producción de gas",
+          "url": "https://www.larepublica.co/empresas/canacol-necesitaria-inversion-de-us-100-millones-para-duplicar-su-produccion-de-gas-4539409",
+          "medio": "La República",
+          "fecha": "2026-12-03T05:01:37Z",
+          "principal": true
+        },
+        {
+          "titulo": "En 17 días, Supersociedades definirá la suerte de los 19 contratos de gas de Canacol",
+          "url": "https://www.larepublica.co/empresas/supersociedades-cita-a-audiencia-para-definir-la-terminacion-de-contratos-de-gas-de-canacol-4538617",
+          "medio": "La República",
+          "fecha": "2026-12-02T02:16:56Z",
+          "principal": true
+        },
+        {
+          "titulo": "Supersociedades ya tiene fecha para definir el futuro de los 19 contratos de gas de Canacol Energy en Colombia",
+          "url": "https://www.eltiempo.com/economia/sectores/supersociedades-pone-fecha-para-definir-el-futuro-de-los-contratos-de-gas-de-canacol-energy-en-colombia-3606131",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-02T01:41:17Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Cementos Argos S.A.",
+      "ticker": "CEMARGOS",
+      "ticker_preferencial": "PFCEMARGOS",
+      "sector": "Materiales y Construcción",
+      "n_noticias": 18,
+      "ultima": "2026-12-18T07:25:00Z",
+      "noticias": [
+        {
+          "titulo": "Calendario de dividendos en Colombia 2027: fechas de pago y estimados",
+          "url": "https://www.rankia.co/blog/analisis-colcap/6331311-calendario-dividendos-colombia",
+          "medio": "Rankia Colombia",
+          "fecha": "2026-12-18T07:25:00Z",
+          "principal": false
+        },
+        {
+          "titulo": "Adopta un Hogar, de Grupo Argos y Nicky Jam, llega a siete viviendas entregadas tras nuevas obras en Antioquia",
+          "url": "https://www.valoraanalitik.com/adopta-un-hogar-nueva-entrega-en-ciudad-bolivar-antioquia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T22:16:54Z",
+          "principal": false
+        },
+        {
+          "titulo": "Ambientes especializados y tecnología solar: así es el colegio que entregaron Grupo Argos y aliados en Nueva Colonia",
+          "url": "https://www.valoraanalitik.com/ambientes-especializados-y-tecnologia-solar-asi-es-el-colegio-que-entregaron-grupo-argos-y-aliados-en-nueva-colonia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T17:12:33Z",
+          "principal": false
+        },
+        {
+          "titulo": "Grupo Argos es el título más destacado del día",
+          "url": "https://www.valoraanalitik.com/grupo-argos-es-el-titulo-mas-destacado-del-dia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T12:28:53Z",
+          "principal": false
+        },
+        {
+          "titulo": "MinVivienda entrega reconocimiento a Grupo Argos por su aporte al desarrollo territorial mediante Obras por Impuestos",
+          "url": "https://www.valoraanalitik.com/minvivienda-entrega-reconocimiento-a-grupo-argos-por-su-aporte-al-desarrollo-territorial-mediante-obras-por-impuestos/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T22:40:00Z",
+          "principal": false
+        },
+        {
+          "titulo": "Postobón se suma a Juntos por Urabá de Grupo Argos con la entrega de 300 piezas de mobiliario escolar en Nueva Colonia",
+          "url": "https://www.valoraanalitik.com/postobon-se-suma-a-juntos-por-uraba-de-grupo-argos-con-la-entrega-de-300-piezas-de-mobiliario-escolar-en-nueva-colonia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T21:20:00Z",
+          "principal": false
+        },
+        {
+          "titulo": "Grupo Argos, Gobierno, Antioquia y aliados entregaron nuevo colegio e iniciaron la construcción del alcantarillado de Nueva Colonia",
+          "url": "https://www.valoraanalitik.com/grupo-argos-gobierno-antioquia-y-aliados-entregaron-nuevo-colegio-e-iniciaron-la-construccion-del-alcantarillado-de-nueva-colonia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T19:44:05Z",
+          "principal": false
+        },
+        {
+          "titulo": "Video | Acción ordinaria de Grupo Argos lideró avances de la semana en Bolsa de Colombia",
+          "url": "https://www.valoraanalitik.com/video-accion-ordinaria-de-grupo-argos-lidero-avances-de-la-semana-en-bolsa-de-colombia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-14T12:24:34Z",
+          "principal": false
+        },
+        {
+          "titulo": "Federación Nacional de Cafeteros y Grupo Argos entregaron una nueva vivienda a familia cafetera en Sevilla, Valle del Cauca",
+          "url": "https://www.valoraanalitik.com/fnc-y-grupo-argos-entregaron-una-nueva-vivienda-en-valle-del-cauca/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-11T17:08:39Z",
+          "principal": false
+        },
+        {
+          "titulo": "Jorge Mario Velásquez, expresidente de Grupo Argos, se suma a la Junta de Paz del Río",
+          "url": "https://www.larepublica.co/empresas/jorge-mario-velasquez-expresidente-de-grupo-argos-se-suma-a-la-junta-directiva-de-paz-del-rio-4544911",
+          "medio": "La República",
+          "fecha": "2026-12-11T15:49:27Z",
+          "principal": false
+        },
+        {
+          "titulo": "Altas cortes y fundaciones Grupo Argos y Santo Domingo reunieron $9.000 millones",
+          "url": "https://www.larepublica.co/empresas/altas-cortes-y-fundaciones-grupo-argos-y-santo-domingo-reunieron-9-000-millones-4544141",
+          "medio": "La República",
+          "fecha": "2026-12-10T18:34:16Z",
+          "principal": false
+        },
+        {
+          "titulo": "Colaboradores de sector justicia, Fundación Santo Domingo y Grupo Argos impulsan reconstrucción de viviendas en Chocó con recursos por $9.000 millones",
+          "url": "https://www.valoraanalitik.com/fundacion-santo-domingo-y-grupo-argos-impulsan-reconstruccion-de-viviendas-en-choco/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-10T18:23:18Z",
+          "principal": false
+        },
+        {
+          "titulo": "Odinsa cedería a Grupo Argos cinco vías, dos aeropuertos y una empresa de aguas en México",
+          "url": "https://www.larepublica.co/empresas/odinsa-cederia-a-grupo-argos-cinco-vias-dos-aeropuertos-y-una-empresa-de-aguas-4543535",
+          "medio": "La República",
+          "fecha": "2026-12-10T05:01:36Z",
+          "principal": false
+        },
+        {
+          "titulo": "Grupo Argos entregó 100 viviendas mejoradas en Barranquilla: ¿qué incluyó el proyecto?",
+          "url": "https://www.valoraanalitik.com/grupo-argos-entrego-100-viviendas-mejoradas-en-barranquilla/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-09T21:36:44Z",
+          "principal": false
+        },
+        {
+          "titulo": "Escisión de Odinsa hacia el Grupo Argos se cerraría en el segundo semestre de 2027",
+          "url": "https://www.larepublica.co/empresas/escision-de-odinsa-hacia-el-grupo-argos-se-cerraria-en-el-segundo-semestre-de-2027-4543295",
+          "medio": "La República",
+          "fecha": "2026-12-09T17:11:18Z",
+          "principal": false
+        }
+      ]
+    },
+    {
+      "nombre": "Grupo Argos S.A.",
+      "ticker": "GRUPOARGOS",
+      "ticker_preferencial": "PFGRUPOARGOS",
+      "sector": "Infraestructura e Inversión",
+      "n_noticias": 17,
+      "ultima": "2026-12-18T07:25:00Z",
+      "noticias": [
+        {
+          "titulo": "Calendario de dividendos en Colombia 2027: fechas de pago y estimados",
+          "url": "https://www.rankia.co/blog/analisis-colcap/6331311-calendario-dividendos-colombia",
+          "medio": "Rankia Colombia",
+          "fecha": "2026-12-18T07:25:00Z",
+          "principal": false
+        },
+        {
+          "titulo": "Adopta un Hogar, de Grupo Argos y Nicky Jam, llega a siete viviendas entregadas tras nuevas obras en Antioquia",
+          "url": "https://www.valoraanalitik.com/adopta-un-hogar-nueva-entrega-en-ciudad-bolivar-antioquia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T22:16:54Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ambientes especializados y tecnología solar: así es el colegio que entregaron Grupo Argos y aliados en Nueva Colonia",
+          "url": "https://www.valoraanalitik.com/ambientes-especializados-y-tecnologia-solar-asi-es-el-colegio-que-entregaron-grupo-argos-y-aliados-en-nueva-colonia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T17:12:33Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Argos es el título más destacado del día",
+          "url": "https://www.valoraanalitik.com/grupo-argos-es-el-titulo-mas-destacado-del-dia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T12:28:53Z",
+          "principal": true
+        },
+        {
+          "titulo": "MinVivienda entrega reconocimiento a Grupo Argos por su aporte al desarrollo territorial mediante Obras por Impuestos",
+          "url": "https://www.valoraanalitik.com/minvivienda-entrega-reconocimiento-a-grupo-argos-por-su-aporte-al-desarrollo-territorial-mediante-obras-por-impuestos/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T22:40:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Postobón se suma a Juntos por Urabá de Grupo Argos con la entrega de 300 piezas de mobiliario escolar en Nueva Colonia",
+          "url": "https://www.valoraanalitik.com/postobon-se-suma-a-juntos-por-uraba-de-grupo-argos-con-la-entrega-de-300-piezas-de-mobiliario-escolar-en-nueva-colonia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T21:20:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Argos, Gobierno, Antioquia y aliados entregaron nuevo colegio e iniciaron la construcción del alcantarillado de Nueva Colonia",
+          "url": "https://www.valoraanalitik.com/grupo-argos-gobierno-antioquia-y-aliados-entregaron-nuevo-colegio-e-iniciaron-la-construccion-del-alcantarillado-de-nueva-colonia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T19:44:05Z",
+          "principal": true
+        },
+        {
+          "titulo": "Video | Acción ordinaria de Grupo Argos lideró avances de la semana en Bolsa de Colombia",
+          "url": "https://www.valoraanalitik.com/video-accion-ordinaria-de-grupo-argos-lidero-avances-de-la-semana-en-bolsa-de-colombia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-14T12:24:34Z",
+          "principal": true
+        },
+        {
+          "titulo": "Federación Nacional de Cafeteros y Grupo Argos entregaron una nueva vivienda a familia cafetera en Sevilla, Valle del Cauca",
+          "url": "https://www.valoraanalitik.com/fnc-y-grupo-argos-entregaron-una-nueva-vivienda-en-valle-del-cauca/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-11T17:08:39Z",
+          "principal": true
+        },
+        {
+          "titulo": "Jorge Mario Velásquez, expresidente de Grupo Argos, se suma a la Junta de Paz del Río",
+          "url": "https://www.larepublica.co/empresas/jorge-mario-velasquez-expresidente-de-grupo-argos-se-suma-a-la-junta-directiva-de-paz-del-rio-4544911",
+          "medio": "La República",
+          "fecha": "2026-12-11T15:49:27Z",
+          "principal": true
+        },
+        {
+          "titulo": "Altas cortes y fundaciones Grupo Argos y Santo Domingo reunieron $9.000 millones",
+          "url": "https://www.larepublica.co/empresas/altas-cortes-y-fundaciones-grupo-argos-y-santo-domingo-reunieron-9-000-millones-4544141",
+          "medio": "La República",
+          "fecha": "2026-12-10T18:34:16Z",
+          "principal": true
+        },
+        {
+          "titulo": "Colaboradores de sector justicia, Fundación Santo Domingo y Grupo Argos impulsan reconstrucción de viviendas en Chocó con recursos por $9.000 millones",
+          "url": "https://www.valoraanalitik.com/fundacion-santo-domingo-y-grupo-argos-impulsan-reconstruccion-de-viviendas-en-choco/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-10T18:23:18Z",
+          "principal": true
+        },
+        {
+          "titulo": "Odinsa cedería a Grupo Argos cinco vías, dos aeropuertos y una empresa de aguas en México",
+          "url": "https://www.larepublica.co/empresas/odinsa-cederia-a-grupo-argos-cinco-vias-dos-aeropuertos-y-una-empresa-de-aguas-4543535",
+          "medio": "La República",
+          "fecha": "2026-12-10T05:01:36Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Argos entregó 100 viviendas mejoradas en Barranquilla: ¿qué incluyó el proyecto?",
+          "url": "https://www.valoraanalitik.com/grupo-argos-entrego-100-viviendas-mejoradas-en-barranquilla/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-09T21:36:44Z",
+          "principal": true
+        },
+        {
+          "titulo": "Escisión de Odinsa hacia el Grupo Argos se cerraría en el segundo semestre de 2027",
+          "url": "https://www.larepublica.co/empresas/escision-de-odinsa-hacia-el-grupo-argos-se-cerraria-en-el-segundo-semestre-de-2027-4543295",
+          "medio": "La República",
+          "fecha": "2026-12-09T17:11:18Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Grupo Aval Acciones y Valores S.A.",
+      "ticker": "GRUPOAVAL",
+      "ticker_preferencial": "PFAVAL",
+      "sector": "Banca y Finanzas",
+      "n_noticias": 16,
+      "ultima": "2026-12-18T21:40:29Z",
+      "noticias": [
+        {
+          "titulo": "Misión La Guajira, de Grupo Aval y Promigas, gana premio mundial por su impacto en comunidades wayuu",
+          "url": "https://www.eltiempo.com/economia/empresas/mision-la-guajira-de-grupo-aval-y-promigas-gana-premio-mundial-por-su-impacto-en-comunidades-wayuu-3610502",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-18T21:40:29Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Aval fortalece su red de más de 97.000 corresponsales en cerca del 93 % de los municipios del país",
+          "url": "https://www.valoraanalitik.com/grupo-aval-fortalece-su-red-de-corresponsales/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-18T16:50:25Z",
+          "principal": true
+        },
+        {
+          "titulo": "Acciones de Grupo Aval lideran la corrección de la jornada",
+          "url": "https://www.valoraanalitik.com/acciones-de-grupo-aval-lideran-la-correccion-de-la-jornada/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T12:39:48Z",
+          "principal": true
+        },
+        {
+          "titulo": "Tres bancos del Grupo Aval firmaron acuerdos con sus trabajadores; estos serán los beneficios",
+          "url": "https://www.valoraanalitik.com/grupo-aval-acuerdos-trabajadores/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-14T15:20:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Coomeva Medicina Prepagada y Banco de Occidente, mejores empresas para trabajar",
+          "url": "https://www.larepublica.co/empresas/coomeva-medicina-prepagada-banco-de-occidente-y-cuc-lideran-ranking-de-mejores-empresas-para-trabajar-4541368",
+          "medio": "La República",
+          "fecha": "2026-12-07T05:01:25Z",
+          "principal": true
+        },
+        {
+          "titulo": "Más de 9.300 colaboradores participaron en la primera Semana del Bienestar Financiero Sostenible de Grupo Aval",
+          "url": "https://www.valoraanalitik.com/grupo-aval-reunio-a-9-300-colaboradores-en-su-semana-del-bienestar-financiero/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-02T21:43:05Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Aval lanza Aval Inmobiliario y unifica en un solo portal digital la oferta de inmuebles de sus entidades",
+          "url": "https://www.valoraanalitik.com/grupo-aval-lanza-aval-inmobiliario-y-unifica-en-un-solo-portal-digital-la-oferta-de-inmuebles-de-sus-entidades/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-30T20:22:05Z",
+          "principal": true
+        },
+        {
+          "titulo": "¿Quién es Gerardo Hernández? La hoja de vida del nuevo presidente del Grupo Aval",
+          "url": "https://www.eltiempo.com/economia/quien-es-gerardo-hernandez-la-hoja-de-vida-del-nuevo-presidente-del-grupo-aval-3604180",
+          "medio": "El Tiempo",
+          "fecha": "2026-11-26T19:43:47Z",
+          "principal": true
+        },
+        {
+          "titulo": "Hernando Osorio asume como presidente encargado de AV Villas tras la llegada de Gerardo Hernández a la cabeza del Grupo Aval",
+          "url": "https://www.eltiempo.com/economia/hernando-osorio-asume-como-presidente-encargado-de-av-villas-tras-la-llegada-de-gerardo-hernandez-a-la-cabeza-del-grupo-aval-3604331",
+          "medio": "El Tiempo",
+          "fecha": "2026-11-25T23:40:02Z",
+          "principal": true
+        },
+        {
+          "titulo": "Hernando Osorio asume en encargo la presidencia de AV Villas tras salida de Gerardo Hernández",
+          "url": "https://www.valoraanalitik.com/hernando-osorio-asume-en-encargo-la-presidencia-de-av-villas/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-25T23:03:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Cambios en Grupo Aval: renuncia María Lorena Gutiérrez; Gerardo Hernández asumirá la presidencia del conglomerado",
+          "url": "https://www.eltiempo.com/economia/empresas/cambios-en-grupo-aval-renuncia-maria-lorena-gutierrez-gerardo-hernandez-asumira-la-presidencia-del-conglomerado-3604149",
+          "medio": "El Tiempo",
+          "fecha": "2026-11-25T17:43:20Z",
+          "principal": true
+        },
+        {
+          "titulo": "Quién es Gerardo Hernández Correa, el nuevo presidente del Grupo Aval",
+          "url": "https://www.portafolio.co/economia/finanzas/quien-es-gerardo-hernandez-correa-nuevo-presidente-del-grupo-aval-507073",
+          "medio": "Portafolio",
+          "fecha": "2026-11-25T15:41:36Z",
+          "principal": true
+        },
+        {
+          "titulo": "Exclusiva | Sarmiento Gutiérrez revela lo que viene para Grupo Aval tras cambios en cúpula directiva",
+          "url": "https://www.valoraanalitik.com/lo-que-viene-para-grupo-aval-cambios-cupula/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-25T14:11:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Jorge Castaño cambiará su rol en Grupo Aval: será vicepresidente ejecutivo del conglomerado",
+          "url": "https://www.valoraanalitik.com/jorge-castano-cambiara-su-rol-en-grupo-aval-sera-vicepresidente-ejecutivo-del-conglomerado/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-25T12:21:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Atención | Gerardo Hernández será el nuevo presidente del Grupo Aval: esta es su trayectoria",
+          "url": "https://www.valoraanalitik.com/gerardo-hernandez-sera-nuevo-presidente-grupo-aval/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-25T11:53:00Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Avianca Group International",
+      "ticker": "AVIANCA",
+      "ticker_preferencial": null,
+      "sector": "Transporte Aéreo",
+      "n_noticias": 11,
+      "ultima": "2026-12-18T20:57:36Z",
+      "noticias": [
+        {
+          "titulo": "Avianca retomó la ruta directa Cali-Miami con frecuencias diarias hasta enero de 2027",
+          "url": "https://www.larepublica.co/empresas/avianca-retomo-la-ruta-directa-cali-miami-con-frecuencias-diarias-hasta-enero-de-2027-4550115",
+          "medio": "La República",
+          "fecha": "2026-12-18T20:57:36Z",
+          "principal": true
+        },
+        {
+          "titulo": "Avianca hizo alianza con Air China para vuelos, con escalas, desde América hasta Asia",
+          "url": "https://www.larepublica.co/empresas/vuelos-hacia-china-con-avianca-4546940",
+          "medio": "La República",
+          "fecha": "2026-12-15T00:23:01Z",
+          "principal": true
+        },
+        {
+          "titulo": "Relevante | Avianca llegará por primera vez a China mediante alianza con Air China",
+          "url": "https://www.valoraanalitik.com/avianca-llegara-por-primera-vez-a-china-alianza-air-china/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-14T14:15:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Avianca Puts Barranquilla–New York Tickets on Sale for a February 2 Launch",
+          "url": "https://www.financecolombia.com/avianca-puts-barranquilla-new-york-tickets-on-sale-for-a-february-2-launch/",
+          "medio": "Finance Colombia",
+          "fecha": "2026-12-11T20:07:16Z",
+          "principal": true
+        },
+        {
+          "titulo": "Entrevista | Avianca cumple 107 años de historia: Gabriel Oliva, CEO de la aerolínea, reafirma inversiones y fuerte plan de crecimiento",
+          "url": "https://www.valoraanalitik.com/avianca-entrevista-gabriel-oliva-ceo-plan-inversiones-crecimiento/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-06T15:00:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Avianca cumple 107 años y muestra el peso de su operación en el mercado colombiano",
+          "url": "https://www.larepublica.co/empresas/avianca-cumple-107-anos-y-muestra-el-peso-de-su-operacion-en-el-mercado-colombiano-4541550",
+          "medio": "La República",
+          "fecha": "2026-12-05T05:01:50Z",
+          "principal": true
+        },
+        {
+          "titulo": "Eduardo Arenas será el nuevo presidente de Avianca Cargo y Diogo Elias pasará a ser CCO de la aerolínea GOL",
+          "url": "https://www.valoraanalitik.com/eduardo-arenas-nuevo-presidente-de-avianca-cargo-diogo-elias-cco-de-gol/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-02T03:00:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Aeropuerto JFK de Nueva York abre nueva terminal 6 con Avianca como mayor operador y única firma de América Latina",
+          "url": "https://www.valoraanalitik.com/aeropuerto-jfk-de-nueva-york-abre-nueva-terminal-6-con-avianca-como-mayor-operador/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-01T20:40:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Avianca’s Margin Narrows as Abra Group’s Fuel Bill Climbs 66%",
+          "url": "https://www.financecolombia.com/aviancas-margin-narrows-as-abra-groups-fuel-bill-climbs-66/",
+          "medio": "Finance Colombia",
+          "fecha": "2026-11-30T20:12:21Z",
+          "principal": true
+        },
+        {
+          "titulo": "Avianca, Latam y Wingo lanzan descuentos de hasta 63% en tiquetes por Black Friday",
+          "url": "https://www.larepublica.co/empresas/avianca-latam-y-wingo-lanzan-descuentos-de-hasta-63-en-tiquetes-por-black-friday-4534620",
+          "medio": "La República",
+          "fecha": "2026-11-27T11:31:38Z",
+          "principal": true
+        },
+        {
+          "titulo": "Avianca movilizó más de 45.000 pasajeros desde y hacia Barranquilla durante la final de la Conmebol Sudamericana",
+          "url": "https://www.eltiempo.com/economia/finanzas-personales/avianca-movilizo-mas-de-45-000-pasajeros-desde-y-hacia-barranquilla-durante-la-final-de-la-conmebol-sudamericana-3604623",
+          "medio": "El Tiempo",
+          "fecha": "2026-11-26T20:05:50Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Grupo Cibest S.A.",
+      "ticker": "CIBEST",
+      "ticker_preferencial": "PFCIBEST",
+      "sector": "Banca y Finanzas",
+      "n_noticias": 11,
+      "ultima": "2026-12-16T20:15:19Z",
+      "noticias": [
+        {
+          "titulo": "Dólar a $3.400 y tasa del Banco de la República en 11,5%, estimación para 2027 de Bancolombia",
+          "url": "https://www.portafolio.co/economia/crecimiento/dolar-a-3-400-y-tasa-del-banco-de-la-republica-en-11-5-estimacion-para-2027-de-bancolombia-508467",
+          "medio": "Portafolio",
+          "fecha": "2026-12-16T20:15:19Z",
+          "principal": true
+        },
+        {
+          "titulo": "Carolina Nieto será la nueva vicepresidenta de Reputación y Comunicaciones de Bancolombia",
+          "url": "https://www.valoraanalitik.com/carolina-nieto-sera-la-nueva-vicepresidenta-de-reputacion-y-comunicaciones-de-bancolombia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T14:45:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Colombia repartió unos US$ 700 millones en dividendos en el tercer trimestre, con Cibest como protagonista",
+          "url": "https://www.eltiempo.com/economia/sector-financiero/colombia-repartio-unos-us-700-millones-en-dividendos-en-el-tercer-trimestre-con-cibest-como-protagonista-3608085",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-10T12:52:11Z",
+          "principal": true
+        },
+        {
+          "titulo": "Bancolombia compró cinco bodegas en Bogotá a Logistic Properties of the Americas por $500.000 millones",
+          "url": "https://www.valoraanalitik.com/bancolombia-compro-bodegas-bogota-lpa/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-03T14:00:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Cibest (Bancolombia) inicia cobertura sobre Parex: estima fuerte repunte en la acción y aumento de producción",
+          "url": "https://www.valoraanalitik.com/grupo-cibest-cobertura-parex-bolsa-colombia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-01T21:32:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Nequi cerrará el 2026 con casi 30 millones de usuarios y anuncia más lanzamientos e inversión para 2027",
+          "url": "https://www.valoraanalitik.com/nequi-cerrara-el-2026-con-casi-30-millones-de-usuarios-y-anuncia-mas-lanzamientos-e-inversion-para-2027/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-30T21:00:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Ryan Castro llega a Nequi con su famoso 'Awoo': el cambio que notarán los usuarios al enviar plata",
+          "url": "https://www.portafolio.co/economia/finanzas/ryan-castro-llega-a-nequi-con-su-famoso-awoo-el-cambio-que-notaran-los-usuarios-al-enviar-plata-507411",
+          "medio": "Portafolio",
+          "fecha": "2026-11-30T19:08:50Z",
+          "principal": true
+        },
+        {
+          "titulo": "Bolsa colombiana tendría potencial de retorno de 17,8% en 2027, según proyección de Grupo Cibest",
+          "url": "https://www.portafolio.co/economia/finanzas/bolsa-colombiana-tendria-potencial-de-retorno-de-17-8-en-2027-segun-proyeccion-de-grupo-cibest-507164",
+          "medio": "Portafolio",
+          "fecha": "2026-11-26T17:38:25Z",
+          "principal": true
+        },
+        {
+          "titulo": "Top Picks de Cibest Capital noviembre 2026: estas son cuatro acciones con mayor potencial de crecimiento en el mercado colombiano",
+          "url": "https://www.valoraanalitik.com/actualizacion-top-picks-de-cibest-capital-estas-son-cuatro-acciones-con-mayor-potencial-de-crecimiento-en-el-mercado-colombiano/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-26T13:30:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Bancolombia, Nequi y Wompi podrían sumar la red de PTM al ecosistema de pagos de Grupo Cibest tras aval de la SIC",
+          "url": "https://www.portafolio.co/economia/finanzas/bancolombia-nequi-y-wompi-podrian-sumar-la-red-de-ptm-al-ecosistema-de-pagos-de-grupo-cibest-tras-aval-de-la-sic-507068",
+          "medio": "Portafolio",
+          "fecha": "2026-11-25T15:00:44Z",
+          "principal": true
+        },
+        {
+          "titulo": "Cajeros de Bancolombia dejarán de entregar billetes de $10.000: Estas son las causas",
+          "url": "https://www.valoraanalitik.com/cajeros-de-bancolombia-dejaran-de-entregar-billetes-de-10-000-estas-son-las-causas/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-24T23:02:11Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Almacenes Éxito S.A.",
+      "ticker": "EXITO",
+      "ticker_preferencial": null,
+      "sector": "Comercio Minorista / Retail",
+      "n_noticias": 9,
+      "ultima": "2026-12-18T16:50:25Z",
+      "noticias": [
+        {
+          "titulo": "Grupo Aval fortalece su red de más de 97.000 corresponsales en cerca del 93 % de los municipios del país",
+          "url": "https://www.valoraanalitik.com/grupo-aval-fortalece-su-red-de-corresponsales/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-18T16:50:25Z",
+          "principal": false
+        },
+        {
+          "titulo": "Alianza entre Éxito y la fintech SUMAS permite financiar compras en menos de un minuto; así funciona",
+          "url": "https://www.valoraanalitik.com/alianza-exito-fintech-sumas-financia-compra/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-13T17:00:59Z",
+          "principal": true
+        },
+        {
+          "titulo": "Terpel comprará los activos de 21 estaciones de combustibles que tiene Almacenes Éxito",
+          "url": "https://www.larepublica.co/empresas/terpel-comprara-los-activos-de-21-estaciones-de-combustibles-que-tiene-almacenes-exito-4541415",
+          "medio": "La República",
+          "fecha": "2026-12-05T00:24:46Z",
+          "principal": false
+        },
+        {
+          "titulo": "Terpel adquirirá activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
+          "url": "https://www.valoraanalitik.com/terpel-adquirira-activos-de-21-estaciones-de-servicio-de-almacenes-exito-en-colombia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-04T23:33:00Z",
+          "principal": false
+        },
+        {
+          "titulo": "Grupo Éxito prevé vender cuatro millones de buñuelos y 670.000 anchetas este año",
+          "url": "https://www.larepublica.co/empresas/grupo-exito-preve-vender-cuatro-millones-de-bunuelos-y-670-000-anchetas-este-ano-4538572",
+          "medio": "La República",
+          "fecha": "2026-12-02T01:36:17Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Éxito revela qué hará tras toma de rehenes en Cartagena y qué pasará con su almacén y trabajadores",
+          "url": "https://www.valoraanalitik.com/grupo-exito-revela-que-hara-tras-toma-de-rehenes-en-cartagena-y-que-pasara-con-su-almacen-y-trabajadores/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-25T15:50:32Z",
+          "principal": true
+        },
+        {
+          "titulo": "Abelardo de la Espriella confirmó rescate de rehenes en el Éxito de Cartagena",
+          "url": "https://www.valoraanalitik.com/abelardo-de-la-espriella-confirmo-rescate-de-rehenes-en-el-exito-de-cartagena/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-25T11:50:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Abelardo de la Espriella viaja a Cartagena por toma de rehenes en almacén Éxito: esto se sabe",
+          "url": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-viaja-a-cartagena-por-toma-de-rehenes-en-almacen-exito-esto-se-sabe-507025",
+          "medio": "Portafolio",
+          "fecha": "2026-11-24T21:51:47Z",
+          "principal": true
+        },
+        {
+          "titulo": "Gobierno despliega grupos especiales de la Fuerza Pública por retención de personas en Éxito de Cartagena",
+          "url": "https://www.portafolio.co/economia/regiones/gobierno-despliega-grupos-especiales-de-la-fuerza-publica-por-retencion-de-personas-en-exito-de-cartagena-507023",
+          "medio": "Portafolio",
+          "fecha": "2026-11-24T21:28:55Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Interconexión Eléctrica S.A. E.S.P.",
+      "ticker": "ISA",
+      "ticker_preferencial": null,
+      "sector": "Energía y Servicios",
+      "n_noticias": 8,
+      "ultima": "2026-12-04T19:30:00Z",
+      "noticias": [
+        {
+          "titulo": "Air-e enfrenta embargo judicial de $260.924 millones por deudas con ISA y Transelca",
+          "url": "https://www.valoraanalitik.com/air-e-embargo-judicial-deudas-isa-transelca/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-04T19:30:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Video | MSCI Colcap cayó 2,43 % e ISA registró el mayor retroceso de la jornada",
+          "url": "https://www.valoraanalitik.com/msci-colcap-cayo-243-e-isa-registro-el-mayor-retroceso-de-la-jornada/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-03T12:55:17Z",
+          "principal": true
+        },
+        {
+          "titulo": "Gobierno De la Espriella tomó decisión definitiva sobre si venderá parte de Ecopetrol e ISA con la Ley Rescate",
+          "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-tomo-decision-definitiva-sobre-si-vendera-parte-de-ecopetrol-e-isa-con-la-ley-rescate/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-01T11:17:00Z",
+          "principal": false
+        },
+        {
+          "titulo": "Presidenta (e) de ISA lanza grave advertencia sobre deuda de Air-e: 'No vamos a aguantar mucho tiempo'",
+          "url": "https://www.eltiempo.com/economia/sectores/presidenta-e-de-isa-lanza-grave-advertencia-sobre-deuda-de-air-e-no-vamos-a-aguantar-mucho-tiempo-3604687",
+          "medio": "El Tiempo",
+          "fecha": "2026-11-29T14:08:39Z",
+          "principal": true
+        },
+        {
+          "titulo": "ISA anunció que Olga Castaño volverá a su cargo e informó cambios en su gabinete directivo",
+          "url": "https://www.larepublica.co/empresas/isa-anuncio-que-olga-castano-volvera-a-su-cargo-e-informo-cambios-en-su-gobierno-corporativo-4535381",
+          "medio": "La República",
+          "fecha": "2026-11-27T22:01:35Z",
+          "principal": true
+        },
+        {
+          "titulo": "ISA anuncia cambios en su equipo directivo: estos son los movimientos",
+          "url": "https://www.valoraanalitik.com/isa-anuncia-cambios-en-su-equipo-directivo/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-27T18:06:13Z",
+          "principal": true
+        },
+        {
+          "titulo": "'No vamos a aguantar mucho tiempo sin esos recursos': presidenta (e) de ISA lanza advertencia sobre deuda de Air-e",
+          "url": "https://www.eltiempo.com/economia/sectores/no-vamos-a-aguantar-mucho-tiempo-sin-esos-recursos-presidenta-e-de-isa-lanza-advertencia-sobre-deuda-de-air-e-3604687",
+          "medio": "El Tiempo",
+          "fecha": "2026-11-27T12:15:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Dinamarca aporta US$4,5 millones para impulsar la interconexión eléctrica entre Colombia y Panamá",
+          "url": "https://www.portafolio.co/economia/gobierno/dinamarca-aporta-us-4-5-millones-para-impulsar-la-interconexion-electrica-entre-colombia-y-panama-507013",
+          "medio": "Portafolio",
+          "fecha": "2026-11-24T20:56:05Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Organización Terpel S.A.",
+      "ticker": "TERPEL",
+      "ticker_preferencial": null,
+      "sector": "Distribución de Combustibles",
+      "n_noticias": 8,
+      "ultima": "2026-12-11T22:55:20Z",
+      "noticias": [
+        {
+          "titulo": "Terpel comprará su tercera planta solar y ampliará su negocio de energías renovables",
+          "url": "https://www.larepublica.co/empresas/terpel-comprara-su-tercera-planta-solar-y-ampliara-su-negocio-de-energias-renovables-4545080",
+          "medio": "La República",
+          "fecha": "2026-12-11T22:55:20Z",
+          "principal": true
+        },
+        {
+          "titulo": "Terpel apuesta por la energía solar en Colombia: adquiere nuevo parque que abastecería a cerca de 23.000 hogares",
+          "url": "https://www.portafolio.co/economia/regiones/terpel-apuesta-por-la-energia-solar-en-colombia-adquiere-nuevo-parque-que-abasteceria-a-cerca-de-23-000-hogares-508156",
+          "medio": "Portafolio",
+          "fecha": "2026-12-11T21:10:39Z",
+          "principal": true
+        },
+        {
+          "titulo": "Terpel y UNO Corp, los gigantes que se están disputando el negocio de los combustibles",
+          "url": "https://www.larepublica.co/empresas/terpel-y-uno-corp-los-gigantes-que-se-disputan-el-negocio-de-los-combustibles-4542688",
+          "medio": "La República",
+          "fecha": "2026-12-09T05:01:11Z",
+          "principal": true
+        },
+        {
+          "titulo": "Terpel comprará los activos de 21 estaciones de combustibles que tiene Almacenes Éxito",
+          "url": "https://www.larepublica.co/empresas/terpel-comprara-los-activos-de-21-estaciones-de-combustibles-que-tiene-almacenes-exito-4541415",
+          "medio": "La República",
+          "fecha": "2026-12-05T00:24:46Z",
+          "principal": true
+        },
+        {
+          "titulo": "Terpel adquirirá activos de 21 estaciones de servicio de Almacenes Éxito en Colombia",
+          "url": "https://www.valoraanalitik.com/terpel-adquirira-activos-de-21-estaciones-de-servicio-de-almacenes-exito-en-colombia/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-04T23:33:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Terpel registró la mayor subida en una jornada de leve avance del MSCI Colcap",
+          "url": "https://www.valoraanalitik.com/terpel-registro-mayor-subida-en-una-jornada-del-msci-colcap/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-02T12:37:23Z",
+          "principal": true
+        },
+        {
+          "titulo": "Terpel suscribió un contrato con Ecopetrol S.A. para la compra del combustible JET A/A1",
+          "url": "https://www.larepublica.co/empresas/terpel-suscribio-un-contrato-con-ecopetrol-s-a-para-la-compra-del-combustible-jet-a-a1-4535722",
+          "medio": "La República",
+          "fecha": "2026-11-28T00:30:07Z",
+          "principal": true
+        },
+        {
+          "titulo": "Terpel cerró absorción del parque Planeta Rica, planta que compró por $40.108 millones",
+          "url": "https://www.larepublica.co/empresas/terpel-cerro-absorcion-del-parque-planeta-rica-planta-que-compro-por-40-108-millones-4534939",
+          "medio": "La República",
+          "fecha": "2026-11-27T12:51:18Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Grupo Energía Bogotá S.A. E.S.P.",
+      "ticker": "GEB",
+      "ticker_preferencial": null,
+      "sector": "Energía y Servicios",
+      "n_noticias": 5,
+      "ultima": "2026-12-04T23:39:20Z",
+      "noticias": [
+        {
+          "titulo": "GEB y La Caisse comprarán a Brookfield tres transmisoras de energía eléctrica en Brasil",
+          "url": "https://www.larepublica.co/empresas/geb-y-la-caisse-compraran-a-brookfield-tres-transmisoras-de-energia-electrica-en-brasil-4541283",
+          "medio": "La República",
+          "fecha": "2026-12-04T23:39:20Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Energía Bogotá aprobó emisión de hasta 450 millones de nuevas acciones",
+          "url": "https://www.larepublica.co/empresas/grupo-energia-bogota-aprobo-emision-de-hasta-450-millones-de-nuevas-acciones-4537153",
+          "medio": "La República",
+          "fecha": "2026-11-30T20:05:11Z",
+          "principal": true
+        },
+        {
+          "titulo": "Relevante | Grupo Energía Bogotá colocará hasta 450 millones de acciones, tras aprobación de los accionistas",
+          "url": "https://www.valoraanalitik.com/grupo-energia-bogota-colocara-acciones-adr/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-30T15:53:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "GEB y Cálidda llevarán gas natural a 15 ciudades del centro y sur de Perú",
+          "url": "https://www.valoraanalitik.com/geb-y-calidda-llevaran-gas-natural-a-15-ciudades-del-centro-y-sur-de-peru/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-26T19:20:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Cálidda, filial del GEB, firmó nuevo acuerdo con Perú para llevar gas natural a 15 ciudades",
+          "url": "https://www.larepublica.co/empresas/acuerdo-firmado-por-filial-del-geb-con-peru-para-proveer-gas-natural-4534152",
+          "medio": "La República",
+          "fecha": "2026-11-26T16:06:02Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Grupo Nutresa S.A.",
+      "ticker": "NUTRESA",
+      "ticker_preferencial": null,
+      "sector": "Alimentos y Bebidas",
+      "n_noticias": 4,
+      "ultima": "2026-12-15T18:00:00Z",
+      "noticias": [
+        {
+          "titulo": "Así será la transformación de Presto bajo el control de Nutresa (Gilinski); rescata su logo original y ajusta el menú",
+          "url": "https://www.valoraanalitik.com/presto-control-nutresa-gilinski-logo/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-15T18:00:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Con nueva jugada en el negocio de los helados, Nutresa busca quedarse con los conos Gussto",
+          "url": "https://www.larepublica.co/empresas/nutresa-busca-quedarse-con-los-conos-gustto-para-su-portafolio-de-mas-de-20-helados-4539226",
+          "medio": "La República",
+          "fecha": "2026-12-02T22:05:21Z",
+          "principal": true
+        },
+        {
+          "titulo": "Nutresa, de Gilinski, fortalece su segmento de helados; va por el negocio de conos de la marca Gustto",
+          "url": "https://www.valoraanalitik.com/nutresa-gilinski-fortalece-segmento-helados/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-02T21:02:28Z",
+          "principal": true
+        },
+        {
+          "titulo": "Nutresa puso en marcha cinco de sus ocho proyectos en el Chocó tras el terremoto",
+          "url": "https://www.larepublica.co/empresas/nutresa-puso-en-marcha-cinco-de-sus-ocho-proyectos-en-el-choco-tras-el-terremoto-4533171",
+          "medio": "La República",
+          "fecha": "2026-11-25T18:10:25Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Grupo de Inversiones Suramericana S.A.",
+      "ticker": "GRUPOSURA",
+      "ticker_preferencial": "PFGRUPSURA",
+      "sector": "Servicios Financieros",
+      "n_noticias": 4,
+      "ultima": "2026-12-18T07:25:00Z",
+      "noticias": [
+        {
+          "titulo": "Calendario de dividendos en Colombia 2027: fechas de pago y estimados",
+          "url": "https://www.rankia.co/blog/analisis-colcap/6331311-calendario-dividendos-colombia",
+          "medio": "Rankia Colombia",
+          "fecha": "2026-12-18T07:25:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Grupo Sura presenta balance de 2026: hitos que marcaron su desempeño financiero y fortalecieron su negocio",
+          "url": "https://www.valoraanalitik.com/grupo-sura-presenta-balance-de-2026-hitos-que-marcaron-su-desempeno-financiero-y-fortalecieron-su-negocio/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T14:22:43Z",
+          "principal": true
+        },
+        {
+          "titulo": "‘Es positiva la reactivación de la inversión y ahí estaremos’, dice el CEO de Sura Asset Management",
+          "url": "https://www.portafolio.co/economia/finanzas/es-positiva-la-reactivacion-de-la-inversion-y-ahi-estaremos-dice-el-ceo-de-sura-asset-management-507602",
+          "medio": "Portafolio",
+          "fecha": "2026-12-02T19:28:31Z",
+          "principal": true
+        },
+        {
+          "titulo": "El tigre de SURA se mete en los conciertos con conductor elegido y estudia un seguro para las boletas",
+          "url": "https://www.eltiempo.com/economia/sector-financiero/el-tigre-de-sura-se-mete-en-los-conciertos-con-conductor-elegido-y-estudia-un-seguro-para-las-boletas-3605613",
+          "medio": "El Tiempo",
+          "fecha": "2026-11-30T18:14:47Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Celsia S.A. E.S.P.",
+      "ticker": "CELSIA",
+      "ticker_preferencial": null,
+      "sector": "Energía y Renovables",
+      "n_noticias": 3,
+      "ultima": "2026-12-18T07:25:00Z",
+      "noticias": [
+        {
+          "titulo": "Calendario de dividendos en Colombia 2027: fechas de pago y estimados",
+          "url": "https://www.rankia.co/blog/analisis-colcap/6331311-calendario-dividendos-colombia",
+          "medio": "Rankia Colombia",
+          "fecha": "2026-12-18T07:25:00Z",
+          "principal": false
+        },
+        {
+          "titulo": "Enel y Celsia, las compañías energéticas que concentran 43% de la capacidad solar",
+          "url": "https://www.larepublica.co/empresas/enel-y-celsia-las-companias-energeticas-que-concentran-43-de-la-capacidad-solar-4548661",
+          "medio": "La República",
+          "fecha": "2026-12-17T05:01:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Celsia rechazó un ataque terrorista contra la central hidroeléctrica Alto Tuluá",
+          "url": "https://www.larepublica.co/empresas/celsia-rechazo-un-ataque-terrorista-contra-la-central-hidroelectrica-alto-tulia-en-el-valle-4540472",
+          "medio": "La República",
+          "fecha": "2026-12-04T01:51:38Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Banco Davivienda S.A.",
+      "ticker": "DAVIVIENDA",
+      "ticker_preferencial": null,
+      "sector": "Banca y Finanzas",
+      "n_noticias": 2,
+      "ultima": "2026-12-16T01:30:00Z",
+      "noticias": [
+        {
+          "titulo": "Davivienda propone distribuir a sus accionistas $708.336 millones en dividendos en diciembre",
+          "url": "https://www.valoraanalitik.com/davivienda-propone-distribuir-a-sus-accionistas-708-336-millones-en-dividendos-en-diciembre/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-16T01:30:00Z",
+          "principal": true
+        },
+        {
+          "titulo": "Fundación Bolívar Davivienda destina más de $1.000 millones a obras en Chocó, Valle y el Eje Cafetero para reconstrucción del terremoto",
+          "url": "https://www.eltiempo.com/economia/fundacion-bolivar-davivienda-destina-mas-de-1-000-millones-a-obras-en-choco-valle-y-el-eje-cafetero-para-reconstruccion-del-terremoto-3607774",
+          "medio": "El Tiempo",
+          "fecha": "2026-12-07T22:33:16Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Empresa de Telecomunicaciones de Bogotá S.A. E.S.P.",
+      "ticker": "ETB",
+      "ticker_preferencial": null,
+      "sector": "Telecomunicaciones",
+      "n_noticias": 2,
+      "ultima": "2026-12-10T02:11:30Z",
+      "noticias": [
+        {
+          "titulo": "Bogotá podría capitalizar a ETB por $220.000 millones: así funcionaría la operación",
+          "url": "https://www.valoraanalitik.com/bogota-podria-capitalizar-a-etb-por-220-000-millones-asi-funcionaria-la-operacion/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-12-10T02:11:30Z",
+          "principal": true
+        },
+        {
+          "titulo": "MSCI Colcap subió 4,72 % en la semana y ETB lideró las valorizaciones de la Bolsa de Colombia",
+          "url": "https://www.valoraanalitik.com/msci-colcap-subio-y-etb-lidero-valorizaciones/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-30T12:40:11Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Banco de Bogotá S.A.",
+      "ticker": "BOGOTA",
+      "ticker_preferencial": null,
+      "sector": "Banca y Finanzas",
+      "n_noticias": 1,
+      "ultima": "2026-12-18T07:25:00Z",
+      "noticias": [
+        {
+          "titulo": "Calendario de dividendos en Colombia 2027: fechas de pago y estimados",
+          "url": "https://www.rankia.co/blog/analisis-colcap/6331311-calendario-dividendos-colombia",
+          "medio": "Rankia Colombia",
+          "fecha": "2026-12-18T07:25:00Z",
+          "principal": false
+        }
+      ]
+    },
+    {
+      "nombre": "Mineros S.A.",
+      "ticker": "MINEROS",
+      "ticker_preferencial": null,
+      "sector": "Minería",
+      "n_noticias": 1,
+      "ultima": "2026-11-25T00:08:00Z",
+      "noticias": [
+        {
+          "titulo": "Mineros repartirá US$58,1 millones en dividendos extraordinarios",
+          "url": "https://www.valoraanalitik.com/mineros-repartira-us581-millones-en-dividendos-extraordinarios/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-11-25T00:08:00Z",
+          "principal": true
+        }
+      ]
+    },
+    {
+      "nombre": "Corporación Financiera Colombiana S.A.",
+      "ticker": "CORFICOLCF",
+      "ticker_preferencial": null,
+      "sector": "Banca y Finanzas",
+      "n_noticias": 0,
+      "ultima": null,
+      "noticias": []
+    }
+  ]
+}
